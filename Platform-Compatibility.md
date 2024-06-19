@@ -10,12 +10,13 @@ Neighborly can operate as both a server and on-machine library on these desktop/
 - **FreeBSD** v14
 - **macOS** 12.0 "Monterey"
 - **Windows** on Windows 10
-- **Xbox** (untested) 
 
 ### On-Device Libraries
 You can use Neighborly in your Xamarin or MAUI application as a Nuget package.
 - **iOS** 14 or higher is required.
 - **Android** 7.0 (API 24) or higher is required.
+- **Xbox** (untested) 
+- **PS4** and **Nintendo Switch** via Unity (untested) 
 
 ### Hardware Architectures
 
