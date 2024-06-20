@@ -9,7 +9,7 @@ Neighborly can operate as both a server and on-machine library on these desktop/
 - **Linux** kernel 5.8 on Ubuntu, Debian, CentOS, and RHEL. 
 - **FreeBSD** v14
 - **macOS** 12.0 "Monterey"
-- **Windows** on Windows 10
+- **Windows** 10
 
 ### On-Device Libraries
 You can use Neighborly in your Xamarin or MAUI application as a Nuget package.
